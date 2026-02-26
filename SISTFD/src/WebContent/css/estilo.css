@@ -1,0 +1,48 @@
+#faixa{
+width: 100%;
+background-color:#FFFFFF;
+display: table;
+}
+
+#faixaEstreita{
+width: 100%;
+background-color:#2E8B57;
+height: 10px;
+}
+
+#faixaFina{
+width: 100%;
+background-color:#A52A2A;
+height: 5px;
+}
+
+#corpo{
+ margin: 0 auto;
+ width: 50%;
+ margin-top:40 px;
+ margin-bottom:50px;
+padding-left: 100px;
+padding-top:50px;
+padding-bottom:50px;
+background-color: #FFFFFF;
+display: table;
+letter-spacing: 1px;
+}
+
+
+body{
+background: #00008B;
+}
+
+#log{
+margin: 0 auto;
+width: 30%;
+margin-top:100px;
+padding-top:50px;
+padding-left:80px;
+padding-bottom:50px;
+display:table;
+background-color: #FFFFFF;
+
+}
+
