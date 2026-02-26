@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC "-
+//Hibernate/Hibernate Configuration DTD 3.0//EN" 
+"http://hibernate.sourceforge.net/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+	<session-factory>
+		<property name="hibernate.dialect">org.hibernate.dialect.MySQLDialect</property>
+		<property name="hibernate.connection.driver_class">com.mysql.jdbc.Driver</property>
+		<property name="hibernate.connection.url">jdbc:mysql://localhost:3306/sistfd</property>
+		<property name="hibernate.connection.username">tielle</property>
+		<property name="hibernate.connection.password">12345</property>
+		
+		<property name="hibernate.show_sql">false</property>
+		<property name="hibernate.format_sql">false</property>
+		<property name="hibernate.hbm2ddl.auto">update</property>
+	
+
+		<!-- Mapeamento das Classes -->
+		<mapping class="cederj.entity.Paciente"/>
+		<mapping class="cederj.entity.TratamentoMedico"/>
+		<mapping class="cederj.entity.Agendamento"/>
+		<mapping class="cederj.entity.AgendamentoTransporte"/>
+		<mapping class="cederj.entity.AgendamentoTratamentoMedico"/>
+		<mapping class="cederj.entity.Reembolso"/>
+		<mapping class="cederj.entity.NotaFiscal"/>
+		<mapping class="cederj.entity.ServidorPublico"/>
+		<mapping class="cederj.entity.Administrador"/>
+		<mapping class="cederj.entity.Atendente"/>
+		<mapping class="cederj.entity.UnidadeSaude"/>
+		<mapping class="cederj.entity.Telefone"/>
+		<mapping class="cederj.entity.ParametrosConfiguracao"/>
+		
+	</session-factory>
+</hibernate-configuration>
+
+
+
+
+
+
